@@ -211,10 +211,11 @@ section {
   letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--text-muted); border: 1px solid var(--border);
   padding: 0.3rem 0.8rem; border-radius: 3px;
-  transition: border-color 0.3s, color 0.3s;
-  cursor: default;
+  transition: border-color 0.3s, color 0.3s, background 0.3s;
+  cursor: pointer;
 }
 .reel-tag:hover { border-color: var(--accent); color: var(--accent); }
+.reel-tag.active { border-color: var(--accent); color: #fff; background: var(--accent); }
 
 /* WORK GRID */
 .work-grid {
@@ -451,8 +452,7 @@ footer {
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links">
-      <li><a href="#work">Work</a></li>
-      <li><a href="#showreel">Showreel</a></li>
+      <li><a href="#showreel">Work</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#about">About</a></li>
@@ -470,7 +470,7 @@ footer {
     <p class="hero-sub">I turn creative briefs into polished AI-generated video ads. From concept to final cut, every frame is built to convert.</p>
     <div class="hero-ctas">
       <a href="https://wa.me/639678246419" class="btn-primary" target="_blank">Book a free call</a>
-      <a href="#work" class="btn-outline">View all work</a>
+      <a href="https://drive.google.com/drive/folders/1AJ5lif-eQat5DVmKFj1PiZtEc-S9aWol?usp=drive_link" target="_blank" class="btn-outline">View all work</a>
     </div>
   </div>
 </header>
@@ -501,102 +501,18 @@ footer {
     <iframe src="https://www.youtube.com/embed/yU18tkR3B4s?rel=0" title="Showreel" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:none"></iframe>
   </div>
   <div class="reel-tags fade-in">
-    <span class="reel-tag">Product Ads</span>
-    <span class="reel-tag">UGC-Style</span>
-    <span class="reel-tag">Testimonials</span>
-    <span class="reel-tag">3D Animation</span>
-    <span class="reel-tag">Medical Explainers</span>
-    <span class="reel-tag">Cinematic Narratives</span>
-    <span class="reel-tag">Direct Response</span>
+    <span class="reel-tag active" data-yt="yU18tkR3B4s">UGC Car Testimonial</span>
+    <span class="reel-tag" data-yt="F_snIRq0RLU">Medical Explainer Ad</span>
+    <span class="reel-tag" data-yt="Qlhn0OOnMwI">Product Testimonial</span>
+    <span class="reel-tag" data-yt="OgfBw823plk">3D Animated Ad</span>
+    <span class="reel-tag" data-yt="Ubh1mrDCAZc">Emotional Narrative</span>
+    <span class="reel-tag" data-yt="imtLfwfSSR0">Cinematic 3D Narrative</span>
   </div>
 </section>
 
-<!-- [02] WORK -->
-<section id="work">
-  <p class="section-num fade-in">[02] SELECTED WORK</p>
-  <h2 class="section-title fade-in">Recent Projects</h2>
-  <p class="section-subtitle fade-in">Each project goes from brief to finished ad. Click to watch.</p>
-
-  <div class="work-grid">
-
-    <div class="work-card fade-in" data-youtube="F_snIRq0RLU">
-      <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/F_snIRq0RLU/hqdefault.jpg" alt="Medical Explainer Ad" loading="lazy">
-        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
-      </div>
-      <div class="work-info">
-        <h3><span class="file-icon">&#9654;</span> Medical Explainer Ad</h3>
-        <p>Animated educational ad with clean motion graphics and clear visual storytelling.</p>
-        <span class="work-tag">Motion Graphics</span>
-      </div>
-    </div>
-
-    <div class="work-card fade-in" data-youtube="Qlhn0OOnMwI">
-      <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/Qlhn0OOnMwI/hqdefault.jpg" alt="Product Testimonial" loading="lazy">
-        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
-      </div>
-      <div class="work-info">
-        <h3><span class="file-icon">&#9654;</span> Product Testimonial</h3>
-        <p>AI-generated testimonial ad with realistic characters and product integration.</p>
-        <span class="work-tag">AI UGC</span>
-      </div>
-    </div>
-
-    <div class="work-card fade-in" data-youtube="OgfBw823plk">
-      <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/OgfBw823plk/hqdefault.jpg" alt="3D Animated Ad" loading="lazy">
-        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
-      </div>
-      <div class="work-info">
-        <h3><span class="file-icon">&#9654;</span> 3D Animated Ad</h3>
-        <p>Vibrant 3D animated product ad with dynamic camera work and bold visuals.</p>
-        <span class="work-tag">3D Animation</span>
-      </div>
-    </div>
-
-    <div class="work-card fade-in" data-youtube="Ubh1mrDCAZc">
-      <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/Ubh1mrDCAZc/hqdefault.jpg" alt="Emotional Narrative" loading="lazy">
-        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
-      </div>
-      <div class="work-info">
-        <h3><span class="file-icon">&#9654;</span> Emotional Narrative</h3>
-        <p>Story-driven ad designed to build emotional connection and drive conversions.</p>
-        <span class="work-tag">Storytelling</span>
-      </div>
-    </div>
-
-    <div class="work-card fade-in" data-youtube="yU18tkR3B4s">
-      <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/yU18tkR3B4s/hqdefault.jpg" alt="UGC Car Testimonial" loading="lazy">
-        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
-      </div>
-      <div class="work-info">
-        <h3><span class="file-icon">&#9654;</span> UGC Car Testimonial</h3>
-        <p>Realistic UGC-style testimonial with AI-generated footage and natural voiceover.</p>
-        <span class="work-tag">Direct Response</span>
-      </div>
-    </div>
-
-    <div class="work-card fade-in" data-youtube="imtLfwfSSR0">
-      <div class="work-thumb">
-        <img src="https://img.youtube.com/vi/imtLfwfSSR0/hqdefault.jpg" alt="Cinematic 3D Narrative" loading="lazy">
-        <div class="play-btn"><svg viewBox="0 0 24 24" fill="white" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
-      </div>
-      <div class="work-info">
-        <h3><span class="file-icon">&#9654;</span> Cinematic 3D Narrative</h3>
-        <p>Cinematic story-driven 3D ad with immersive visuals and soundtrack.</p>
-        <span class="work-tag">Cinematic</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- [03] SERVICES -->
+<!-- [02] SERVICES -->
 <section id="services">
-  <p class="section-num fade-in">[03] SERVICES</p>
+  <p class="section-num fade-in">[02] SERVICES</p>
   <h2 class="section-title fade-in">What I Do</h2>
   <p class="section-subtitle fade-in">Full-service AI video production, from concept to delivery.</p>
 
@@ -652,7 +568,7 @@ footer {
 
 <!-- [04] TESTIMONIALS -->
 <section>
-  <p class="section-num fade-in">[04] KIND WORDS</p>
+  <p class="section-num fade-in">[03] KIND WORDS</p>
   <h2 class="section-title fade-in">What Clients Say</h2>
 
   <div class="testimonials-grid">
@@ -691,7 +607,7 @@ footer {
 
 <!-- [05] PROCESS -->
 <section id="process">
-  <p class="section-num fade-in">[05] HOW IT WORKS</p>
+  <p class="section-num fade-in">[04] HOW IT WORKS</p>
   <h2 class="section-title fade-in">My Process</h2>
   <p class="section-subtitle fade-in">Simple and fast. From brief to final cut.</p>
 
@@ -711,9 +627,9 @@ footer {
   </div>
 </section>
 
-<!-- [06] ABOUT -->
+<!-- [05] ABOUT -->
 <section id="about">
-  <p class="section-num fade-in">[06] ABOUT</p>
+  <p class="section-num fade-in">[05] ABOUT</p>
   <h2 class="section-title fade-in">The Editor</h2>
 
   <div class="about-grid fade-in">
@@ -753,9 +669,9 @@ footer {
   </div>
 </section>
 
-<!-- [07] CONTACT -->
+<!-- [06] CONTACT -->
 <section id="contact">
-  <p class="section-num fade-in">[07] CONTACT</p>
+  <p class="section-num fade-in">[06] CONTACT</p>
   <h2 class="section-title fade-in">Let's Work Together</h2>
   <p class="section-subtitle fade-in" style="margin-left:auto;margin-right:auto">Have a project in mind? Reach out and let's make something that converts.</p>
   <div class="contact-links fade-in">
@@ -778,14 +694,6 @@ footer {
   &copy; 2024 Beneth Lian Cole. All rights reserved.
 </footer>
 
-<!-- VIDEO MODAL -->
-<div class="video-modal" id="videoModal">
-  <div class="video-modal-content">
-    <button class="video-modal-close" onclick="closeModal()">&times;</button>
-    <iframe id="modalIframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-  </div>
-</div>
-
 <script>
 // Clock
 function updateClock() {
@@ -797,26 +705,14 @@ function updateClock() {
 updateClock();
 setInterval(updateClock, 30000);
 
-// Video modal
-document.querySelectorAll('.work-card[data-youtube]').forEach(card => {
-  card.addEventListener('click', () => {
-    const id = card.getAttribute('data-youtube');
-    document.getElementById('modalIframe').src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0';
-    document.getElementById('videoModal').classList.add('active');
+// Video tag switcher
+const reelIframe = document.querySelector('.reel-container iframe');
+document.querySelectorAll('.reel-tag[data-yt]').forEach(tag => {
+  tag.addEventListener('click', () => {
+    document.querySelectorAll('.reel-tag').forEach(t => t.classList.remove('active'));
+    tag.classList.add('active');
+    reelIframe.src = 'https://www.youtube.com/embed/' + tag.dataset.yt + '?autoplay=1&rel=0';
   });
-});
-
-function closeModal() {
-  document.getElementById('videoModal').classList.remove('active');
-  document.getElementById('modalIframe').src = '';
-}
-
-document.getElementById('videoModal').addEventListener('click', function(e) {
-  if (e.target === this) closeModal();
-});
-
-document.addEventListener('keydown', function(e) {
-  if (e.key === 'Escape') closeModal();
 });
 
 // Scroll animations
